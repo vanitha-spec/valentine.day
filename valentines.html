@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Valentine Surprise 💖</title>
+  <style>
+    body {
+      background: pink;
+      text-align: center;
+      font-family: Arial;
+      margin-top: 100px;
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #flowers {
+      display: none;
+      font-size: 24px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Click the button ❤️</h2>
+
+  <button onclick="showFlowers()">Click me 💕</button>
+
+  <div id="flowers">
+    🌹🌸🌷<br>
+    Happy Valentine’s Day ❤️<br>
+    🌷🌸🌹
+  </div>
+
+  <script>
+    function showFlowers() {
+      document.getElementById("flowers").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
